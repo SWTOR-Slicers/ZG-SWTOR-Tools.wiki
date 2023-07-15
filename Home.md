@@ -9,29 +9,7 @@ This Blender Add-on provides with a miscellanea of tools to use on **Star Wars: 
 - [ZeroGravitas' SWTOR Tools.](#zerogravitas-swtor-tools)
   - [Installation:](#installation)
   - [ZG SWTOR Tools Status:](#zg-swtor-tools-status)
-  - [SWTOR Materials Tools:](#swtor-materials-tools)
-    - [Process Uber Materials.](#process-uber-materials)
-    - [Customizable SWTOR Shaders.](#customizable-swtor-shaders)
-      - [Add Custom SWTOR Shaders:](#add-custom-swtor-shaders)
-      - [Convert to Custom SWTOR Shaders:](#convert-to-custom-swtor-shaders)
-      - [About the included custom shaders:](#about-the-included-custom-shaders)
-      - [Custom Shader Extras:](#custom-shader-extras)
-      - [About the beta state:](#about-the-beta-state)
-    - [Character's Skin Settings "control panel" Nodegroup.](#characters-skin-settings-control-panel-nodegroup)
-      - [In the 3D Viewer:](#in-the-3d-viewer)
-      - [In the Shader Editor:](#in-the-shader-editor)
-    - [Deduplicate Scene's Materials and Nodegroups.](#deduplicate-scenes-materials-and-nodegroups)
-    - [Set Backface Culling On/Off.](#set-backface-culling-onoff)
-  - [SWTOR Objects Tools:](#swtor-objects-tools)
-    - [Quickscaler.](#quickscaler)
-    - [Merge Double Vertices.](#merge-double-vertices)
-    - [Merge Selected Double Vertices.](#merge-selected-double-vertices)
-    - [Modifiers Tools.](#modifiers-tools)
-  - [SWTOR Misc. Tools:](#swtor-misc-tools)
-    - [Set all .dds to Raw/Packed.](#set-all-dds-to-rawpacked)
-    - [Simplify.](#simplify)
-    - [Pose Position / Rest Position.](#pose-position--rest-position)
-    - [Camera to View.](#camera-to-view)
+
 
 
 ## Installation:
@@ -67,7 +45,7 @@ The current tools are:
 
 <br>
 
-![Alt text](zg_swtor_tools_023.png)
+![Alt text](images/zg_swtor_tools_023.png)
 
 As some of the tools rely on having other resources at hand (set in either this Addon's Preferences or in Blender itself), this panel shows if they effectively are:
 
@@ -78,6 +56,9 @@ As some of the tools rely on having other resources at hand (set in either this 
   * The Legacy version, only compatible with SWTOR 32 bit, which provides with legacy versions of out SWTOR shaders. As their use has become complicated by the release of SWTOR 64 bit, we are considering some new way to use them (their main usefulness comes from their baking-friendly character). Watch this space.
 
 Any tool that needs any of those resources will color itself red when they aren't present. Hover the cursor over them to produce helping tooltips showing what their requirements are.
+
+![Alt text](images/zg_swtor_tools_025.png)
+
 
 
 
