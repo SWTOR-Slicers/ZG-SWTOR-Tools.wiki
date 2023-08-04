@@ -1,6 +1,5 @@
-## Installation and Preferences Settings
+[Home](home)
 
----
 [Installation, Preferences, and Status Panel ](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/wiki/Installation-and-Status-Panel)
 - [Installation and Preferences Settings](Installation-and-Status-Panel#installation-and-preferences-settings)
 - [Status Information Panel](Installation-and-Status-Panel##status-information-panel)
