@@ -1,80 +1,19 @@
 # ZeroGravitas' SWTOR Tools.
 
-Changelog v1.1:
-* New Character's Skin Settings "control panel" Nodegroup.
-* New Deduplicate Materials tool and orphan data purger.
+**This Blender Add-on provides with a miscellanea of tools to use on Star Wars: The Old Republic's game assets, including a Materials Processor to auto-texture models. It grows in features as new ideas come up. Quality of code-wise, "this is not a place of honor": It Just (Kinda) Works™.**
 
-This Blender Add-on provides with a miscellanea of tools to use on **Star Wars: The Old Republic**'s game assets, including an Uber Materials Processor for static game models. It will grow in features as new ideas come up. Quality of code-wise, "this is not a place of honor": It Just (Hardly) Works™.
+(This Add-on relies on previous efforts from fellow slicers, such as the **[.gr2 Importer Addon](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**, which provides some major functionality in places, and the **[Slicers GUI Tool](https://github.com/SWTOR-Slicers/Slicers-GUI)**)
 
-- [ZeroGravitas' SWTOR Tools.](#zerogravitas-swtor-tools)
-  - [Installation:](#installation)
-  - [ZG SWTOR Tools Status:](#zg-swtor-tools-status)
+**Check the Table of Contents at the sidebar of this wiki for installation instructions and each tool's user guide.**
 
+## Recent changes in v.1.3
 
+* Status info header.
+* Integrated Character Assembler Tool.
+* More complete Named Materials Processor replaces previous Uber Processor.
+* Revised Merge Double Vertices preserves hard edges.
+* Smooth Corrective modifier.
+* Item Names Prefixer tool.
+* Pose/Rest switch for all Armatures in scene.
 
-## Installation:
-
-The installation of the Add-on in Blender is quite simple:
-
-1. [**Download the Add-on's "zg_swtors_tool.zip" file from this link**](/zg_swtor_tools.zip). Don't unZip it: it's used as such .zip.
-2. [**Download the "custom_swtor_shaders.blend.zip" file from this link**](/custom_swtor_shaders.blend.zip). UnZip this one and keep the resulting Blender file somewhere in handy. **This file is only necessary if we intend to use the Customizable SWTOR Shaders and their related tools**.
-3. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
-4. Select the Add-on in the file dialog box and click on the `Install Add-on button`.
-5. The Add-on will appear in the Add-ons list with its checkbox un-ticked. Tick it to enable the Add-on.
-6. Twirl the arrow preceding the check-box to reveal some information and, most importantly, **the Add-on's Preference settings**. Filling those is crucial for some of the tools to work correctly. They are:
-
-	![](images/zg_swtor_tools_010.png)
-	* **Path of a "resources" folder**: some of the Add-on's features depend on looking for information and game assets inside a SWTOR assets extraction (typically produced by apps such as SWTOR Slicers or EasyMYP). In the case of a SWTOR Slicers extraction, the "resources" folder is inside the folder set as that app's Output Folder.
-	
-		Click on the folder icon to produce a file browser dialog window where to locate the "resources" folder, or type or copy its path inside the folderpath field.
-		
-	* **Path to a Custom Shaders .blend file (if any)**: only required by a couple of tools that allow us to replace the current .gr2 Add-on's modern SWTOR shaders with custom ones held in one Blender file, meant for us to experiment with and improve upon. See: [Custom SWTOR Shaders (beta)](#custom-swtor-shaders). 
-
-		Click on the file icon to produce a file browser dialog window where to select such a Blender project file, like the one linked in the second step of the installation instructions, or type or copy its path inside the filepath field.
-        
-The Add-on's tools will appear in the 3D Viewport's Sidebar ('n' key), in the "ZG SWTOR" tab (plus a few specific tools in the Shader Editor's Sedebar, too).
-
-![](images/zg_swtor_tools_020.png)
-
-
-The current tools are:
-
-<br>
-
-## ZG SWTOR Tools Status:
-
-<br>
-
-![Alt text](images/zg_swtor_tools_023.png)
-
-As some of the tools rely on having other resources at hand (set in either this Addon's Preferences or in Blender itself), this panel shows if they effectively are:
-
-* 'resources' Folder: this refers to the folder containing the game assets extracted from SWTOR via the Slicers GUI app (it typically is inside the folder designated as Output Folder in that app) or the old EasyMYP.
-* Custom Shaders: it refers to the .blend file holding customizable versions of the current modern SWTOR shaders that you can download alongside this Addon.
-* .gr2 Addon: meaning Darth Atroxa's .gr2 Importer Addon, which exists in two versions:
-  * The current Modern version, which is compatible with both 32 and 64 bit versions of SWTOR and its assets.
-  * The Legacy version, only compatible with SWTOR 32 bit, which provides with legacy versions of out SWTOR shaders. As their use has become complicated by the release of SWTOR 64 bit, we are considering some new way to use them (their main usefulness comes from their baking-friendly character). Watch this space.
-
-Any tool that needs any of those resources will color itself red when they aren't present. Hover the cursor over them to produce helping tooltips showing what their requirements are.
-
-![Alt text](images/zg_swtor_tools_025.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![Alt text](zg_swtor_tools_020.png)
