@@ -6,7 +6,7 @@
 
 [Files Tools](Files-Tools)
 - [SWTOR Character Assembler](Files-Tools#swtor-character-assembler)
-  - [Requirements]Files-Tools(#requirements)
+  - [Requirements](Files-Tools#requirements)
   - [Features](Files-Tools#features)
   - [Limitations](Files-Tools#limitations)
   - [Importing options](Files-Tools#importing-options)
