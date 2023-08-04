@@ -1,9 +1,11 @@
 ## Installation and Preferences Settings
 
 ---
-- [Installation and Preferences Settings](#installation-and-preferences-settings)
-- [Status Information Panel](#status-information-panel)
+[Installation, Preferences, and Status Panel ](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/wiki/Installation-and-Status-Panel)
+- [Installation and Preferences Settings](Installation-and-Status-Panel#installation-and-preferences-settings)
+- [Status Information Panel](Installation-and-Status-Panel##status-information-panel)
 
+[Files Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/wiki/Files-Tools)
 - [SWTOR Character Assembler](#swtor-character-assembler)
   - [Requirements](#requirements)
   - [Features](#features)
@@ -11,6 +13,7 @@
   - [Importing options](#importing-options)
   - [About multiple importings in a same Blender project](#about-multiple-importings-in-a-same-blender-project)
 
+[Materials Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/wiki/Materials-Tools)
 - [Process Named Materials](#process-named-materials)
   - [Requirements](#requirements)
   - [Introduction](#introduction)
@@ -31,12 +34,13 @@
 - [Deduplicate Scene's Materials and Nodegroups](#deduplicate-scenes-materials-and-nodegroups)
 - [Set Backface Culling On/Off](#set-backface-culling-onoff)
 
+[Objects Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/wiki/Objects-Tools)
 - [Quickscaler](#quickscaler)
 - [Merge Double Vertices](#merge-double-vertices)
 - [Merge Selected Double Vertices](#merge-selected-double-vertices)
 - [Modifiers Tools](#modifiers-tools)
 
-
+[Miscellaneous Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/wiki/Miscellaneous-Tools)
 - [Set all .dds to Raw/Packed](5. Misc Tools.md/#set-all-dds-to-rawpacked)
 - [Mask Selected Vertices From Sculpting](#mask-selected-vertices-from-sculpting)
 - [Prefix Selected Items](#prefix-selected-items)
