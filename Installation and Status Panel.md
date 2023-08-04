@@ -1,11 +1,11 @@
-## Installation and Preferences Settings
-
 ---
 
 - [Installation and Preferences Settings](#installation-and-preferences-settings)
 - [Status Information Panel](#status-information-panel)
 
 ---
+
+## Installation and Preferences Settings
 
 **This Add-on assumes a Blender 3.x series version**. Several of its tools ought to work in older versions of Blender, but compatibility might be spotty. **Remember that we can have several versions of Blender installed without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
 
