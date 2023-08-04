@@ -16,4 +16,4 @@
 * Item Names Prefixer tool.
 * Pose/Rest switch for all Armatures in scene.
 
-![Alt text](zg_swtor_tools_020.png)
+![Alt text](images/zg_swtor_tools_020.png)
