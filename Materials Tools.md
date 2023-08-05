@@ -192,7 +192,7 @@ In the **SkinB Shader**:
 
   A problem with its Density input is that such density is dependent on the object's base size (independent of object scaling): for example, a head object will need a far lower density figure than a joined single mesh full body. Experimentation is advised.
   
-  As the diverse channels of information in SWTOR's textures can only do so much in a generalized way, there is a Skin Pores Holdout Mask that allows for manually (or through custom channel mixing trickery) protecting areas of sking from the pores effect. For example: if we use the blue channel of a Devaronian's PaletteMaskMap (`_h`) texturemap and contrast it a little, we can isolate the horns and keep them from showing pores. Black or dark occludes the effect.
+  As the diverse channels of information in SWTOR's textures can only do so much in a generalized way, there is a Skin Pores Holdout Mask that allows for manually (or through custom channel mixing trickery) protecting areas of skin from the pores effect. For example: if we use the blue channel of a Devaronian's PaletteMaskMap (`_h`) texturemap and contrast it a little, we can isolate the horns and keep them from showing pores. Black or dark occludes the effect.
 
 In the **Eye Shader**:
 
@@ -245,7 +245,7 @@ Managing a Player Character or a NPC's skin materials is rather cumbersome, as w
 
 We can take advantage of Blender's Nodegroups by storing all those values in one such Nodegroup per character and have it pass them to the customizable SWTOR SkinB shaders involved.
 
-This tool has two versions: a fully automated one in the 3D Viewer, and another that allows for applying its steps manually. The way they work is as follows:
+This tool has two versions: a fully automated one in the 3D Viewer, and another in the Shader Editor that allows for applying its steps manually. The way they work is as follows:
 
 ### In the 3D Viewer
 
@@ -258,7 +258,7 @@ This tool has two versions: a fully automated one in the 3D Viewer, and another 
 
   2. If it finds among the selected objects any material containing the word "head", it'll copy all the non-texturemap values in the material's SkinB Shader to the Nodegroup. If it doesn't it will copy any other skin material.
 
-  3. Will add an instance of the Nodegroup to every skin material and link its outputs to the SkinB Shader's inputs.
+  3. It will add an instance of the Nodegroup to every skin material and link its outputs to the SkinB Shader's inputs.
  
      (If the **Override Twi'lek GlossMaps** checkbox is ticked, it'll unlink the GlossMap texturemap nodes and link instead common Nodegroup values to those. This is meant to be used for Twi'lek characters, as BioWare did something to their glossiness maps that produces noticeable diferences in shininess between their heads and the rest of their bodies. It's clearly visible ingame.
 
