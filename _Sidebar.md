@@ -21,7 +21,6 @@
   - [Options](Materials-Tools#options)
 - [Customizable SWTOR Shaders](Materials-Tools#customizable-swtor-shaders)
   - [Requirements](Materials-Tools#requirements-1)
-  - [Add Custom SWTOR Shaders](Materials-Tools#add-custom-swtor-shaders)
   - [Introduction](Materials-Tools#introduction-1)
   - [Add Custom SWTOR Shaders](Materials-Tools#add-custom-swtor-shaders)
   - [Convert to Custom SWTOR Shaders](Materials-Tools#convert-to-custom-swtor-shaders)
