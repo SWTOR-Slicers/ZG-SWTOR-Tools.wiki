@@ -45,7 +45,7 @@ This section groups all tools related to SWTOR materials stuff. Some of them hav
 
 ## Introduction
 
-This tool processes all the materials detected in a selection of objects or in all objects in a scene (that is, it reads their materials' names, looks for `.mat` material definition files with matching names inside an extracted SWTOR assets stash, and parses them), locating their texturemaps and linking them to the relevant SWTOR shaders. It's quite speedy, as all the material definition files are centralized in a single folder.
+This tool processes all the materials detected in a selection of objects or in all objects in a scene (that is, it reads their materials' names, looks for `.mat` material definition files with matching names inside an extracted SWTOR assets stash, and parses them), locating their texturemaps and linking them to the relevant SWTOR shaders. It's quite speedy, as all the material definition files are centralized in a single folder at `resources\art\shaders\materials`.
 
 It processes the basic SWTOR shaders (Uber, Creature, Garment, SkinB, HairC and Eyes) plus a few extra ones typical in environmental objects such as EmissiveOnly (glass, holograms), AnimatedUV (animated computer screens, holograms, and others), etc. The list is growing, given that the recently created Area Assembler Addon produces lots of objects with special shader needs
 
@@ -54,6 +54,8 @@ It processes the basic SWTOR shaders (Uber, Creature, Garment, SkinB, HairC and 
 Typically, smallish settings such as a player character's spaceship will be processed instantly, but some sets of objects, such as whole game areas or even whole worlds, can easily have thousands of materials, and Blender might become unresponsive while processing them. Its progress can be followed in Blender's Console output, which will show the objects and materials being processed. Some error messages are prone to appear in the console, due to the tool's current limitations: those are expected, and the tool is meant to discard them.
 
 **If a selected object's material is shared with objects that haven't been selected** (and that's very typical in architectural objects like spaceships or buildings) **they'll show those processed materials, too, as if they would have been included in the selection.** This is their expected behavior. If needed, the way to avoid this would be to isolate the material we don't want to be processed by changing its name to one that doesn't exist in SWTOR's shaders folder.
+
+**If a SWTOR object imported into Blender shows materials with generic names (such as "default", "01 chestSkinB", etc.) that don't exist in the shaders folder, we can rename those materials with ones that *do* exist in that folder, to have them processed**. For example, it's typical for creature-type models such as Akk Dogs to have several material variants, which is why the objects use generic names on import.
 
 ## Limitations
 
